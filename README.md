@@ -73,6 +73,7 @@
 - [Jingdezhen in a Day: Throw Your Own Bowl](https://sinotripguide.com/article-jingdezhen-porcelain-day-tour.html)
 - [Yabuli in One Day: 3 Hours on Snow, 10 on the Clock](https://sinotripguide.com/article-yabuli-ski-day-trip.html)
 - [Putuoshan in one day: 2 ferries, 3 temples, 0 guides](https://sinotripguide.com/article-putuoshan-one-day-private-car.html)
+- [Kaiping in One Day: 15 Watchtowers, 600 Arcades and One Private Car](https://sinotripguide.com/article-kaiping-diaolou-chikan-private-day.html)
 
 ## 🏔️ Nature & Icons
 
@@ -162,6 +163,7 @@
 - [Уишань за один день: плот по Цзюцюйси, чайные горы и гид без русского](https://sinotripguide.com/ru/wuyishan-odnodnevnyy-tur.html)
 - [Фошань за день: храм, сад и водный город без гида](https://sinotripguide.com/ru/foshan-shunde-day-trip.html)
 - [Даньдун за один день: 9 остановок и русский гид](https://sinotripguide.com/ru/dandong-russkiy-gid-odin-den.html)
+- [Тигровое ущелье и Напа за день: без храмов и базаров (Шангри-Ла, 2026)](https://sinotripguide.com/ru/tigrovoe-uschele-napa-odin-den.html)
 
 ## Why Trust These Guides?
 
