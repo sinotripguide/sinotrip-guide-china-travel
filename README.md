@@ -76,6 +76,7 @@
 - [Kaiping in One Day: 15 Watchtowers, 600 Arcades and One Private Car](https://sinotripguide.com/article-kaiping-diaolou-chikan-private-day.html)
 - [Yuanyang in 3 Days: Sunrise Terraces, Jianshui at Dusk](https://sinotripguide.com/article-yuanyang-jianshui-3-day-private.html)
 - [Wudang in 2 Days: ¥164 Ticket, a Cable Car and One Catch](https://sinotripguide.com/article-wudang-2-day-private-tour)
+- [Ningbo in a Day: 8 Stops, 6.5 Hours, One Private Car](https://sinotripguide.com/article-ningbo-day-tour-tianyige-moon-lake.html)
 
 ## 🏔️ Nature & Icons
 
@@ -168,6 +169,7 @@
 - [Тигровое ущелье и Напа за день: без храмов и базаров (Шангри-Ла, 2026)](https://sinotripguide.com/ru/tigrovoe-uschele-napa-odin-den.html)
 - [Янчжоу за один день из Нанкина: храм, озеро и старый город](https://sinotripguide.com/ru/yangzhou-iz-nankina-odin-den.html)
 - [Киты у Вэйчжоу: 2–3 часа, 4,0★ и 82 брони](https://sinotripguide.com/ru/kyty-veychzhou-2-3-chasa)
+- [Пэнлай за 8 часов: стоит ли брать машину с гидом](https://sinotripguide.com/ru/penlay-odin-den-iz-yantaya.html)
 
 ## Why Trust These Guides?
 
