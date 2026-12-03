@@ -98,6 +98,7 @@
 - [Wulong Day Trip: 3 Bridges, 1 Gorge, 1 River Boat (Chongqing, 2026)](https://sinotripguide.com/article-wulong-three-bridges-day-trip)
 - [Four days on the Yangtze: the Three Gorges cruise I would actually book](https://sinotripguide.com/article-yangtze-three-gorges-cruise-4-days)
 - [Emeishan in a Day: ¥160 Now, ¥110 in 12 Days](https://sinotripguide.com/article-emeishan-day-trip-chengdu.html)
+- [Huashan in December: Two Closures Reshape the Trip](https://sinotripguide.com/article-huashan-winter-north-peak-tour.html)
 
 ## 🍜 Food & Tours
 
@@ -172,6 +173,7 @@
 - [Киты у Вэйчжоу: 2–3 часа, 4,0★ и 82 брони](https://sinotripguide.com/ru/kyty-veychzhou-2-3-chasa)
 - [Пэнлай за 8 часов: стоит ли брать машину с гидом](https://sinotripguide.com/ru/penlay-odin-den-iz-yantaya.html)
 - [Шаньтоу за один день: 8 остановок и 6 часов еды](https://sinotripguide.com/ru/shantou-odin-den.html)
+- [Макао за 1 день: автобус, 14 остановок, 30 дней без визы](https://sinotripguide.com/ru/makao-za-odin-den.html)
 
 ## Why Trust These Guides?
 
