@@ -111,6 +111,7 @@
 - [¥90 for a 1,400-Year-Old Buddha: 2 Days in Luoyang (Longmen, White Horse Temple &amp; Shaolin)](https://sinotripguide.com/article-luoyang-2-days.html)
 - [How to Order Food in China Without Speaking Chinese: 12 Words, One QR Code and a ¥15 Bowl of Noodles](https://sinotripguide.com/article-ordering-food-china.html)
 - [Turned Away at 11pm: What a Chinese Hotel Really Needs From a Foreign Passport](https://sinotripguide.com/article-china-hotel-foreign-passport.html)
+- [Beijing Hutong Food Tour: 3 Hours, 3 Kitchens](https://sinotripguide.com/article-beijing-hutong-food-tour-3-hours) — Dongsi hutongs, duck carved at the table, copper hotpot, what the three package tiers actually differ on.
 [Ride It Like a Local: ¥3 Metro, ¥2 Bus and the Phone That Replaces Your Ticket](https://sinotripguide.com/article-public-transport-guide.html)
 
 ---
@@ -174,6 +175,7 @@
 - [Пэнлай за 8 часов: стоит ли брать машину с гидом](https://sinotripguide.com/ru/penlay-odin-den-iz-yantaya.html)
 - [Шаньтоу за один день: 8 остановок и 6 часов еды](https://sinotripguide.com/ru/shantou-odin-den.html)
 - [Макао за 1 день: автобус, 14 остановок, 30 дней без визы](https://sinotripguide.com/ru/makao-za-odin-den.html)
+- [Бэйдаху: 81 трасса, перепад 870 м и день по плану](https://sinotripguide.com/ru/beidahu-gornolyzhnyy-kurort) — Цзилинь, ски-пасс и ночная каталка, три сценария жилья, Универсиада-2027.
 
 ## Why Trust These Guides?
 
