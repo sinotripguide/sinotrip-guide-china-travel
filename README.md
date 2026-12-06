@@ -78,6 +78,7 @@
 - [Wudang in 2 Days: ¥164 Ticket, a Cable Car and One Catch](https://sinotripguide.com/article-wudang-2-day-private-tour)
 - [Ningbo in a Day: 8 Stops, 6.5 Hours, One Private Car](https://sinotripguide.com/article-ningbo-day-tour-tianyige-moon-lake.html)
 - [Tengchong in December: 96°C Water, a Dead Volcano, a Jade Town](https://sinotripguide.com/article-tengchong-hot-springs-december.html)
+- [Snow Town in Two Days: Two Metres of Snow, One Night in the Village](https://sinotripguide.com/article-china-snow-town-2-days.html)
 
 ## 🏔️ Nature & Icons
 
@@ -178,6 +179,7 @@
 - [Макао за 1 день: автобус, 14 остановок, 30 дней без визы](https://sinotripguide.com/ru/makao-za-odin-den.html)
 - [Бэйдаху: 81 трасса, перепад 870 м и день по плану](https://sinotripguide.com/ru/beidahu-gornolyzhnyy-kurort) — Цзилинь, ски-пасс и ночная каталка, три сценария жилья, Универсиада-2027.
 - [Хайкоу зимой: кратер вулкана, аркады Цилоу и город без пляжного глянца](https://sinotripguide.com/ru/haykou-zimoy.html)
+- [Циндао зимой: чайки у пирса, пиво 1903 года и ни одного пляжа](https://sinotripguide.com/ru/qingdao-zimoy.html)
 
 ## Why Trust These Guides?
 
