@@ -114,6 +114,7 @@
 - [How to Order Food in China Without Speaking Chinese: 12 Words, One QR Code and a ¥15 Bowl of Noodles](https://sinotripguide.com/article-ordering-food-china.html)
 - [Turned Away at 11pm: What a Chinese Hotel Really Needs From a Foreign Passport](https://sinotripguide.com/article-china-hotel-foreign-passport.html)
 - [Beijing Hutong Food Tour: 3 Hours, 3 Kitchens](https://sinotripguide.com/article-beijing-hutong-food-tour-3-hours) — Dongsi hutongs, duck carved at the table, copper hotpot, what the three package tiers actually differ on.
+- [Hanfu in Shanghai: What a Yu Garden Photo Shoot Really Costs](https://sinotripguide.com/article-shanghai-yu-garden-hanfu) — Yu Garden, three package tiers, Monday closure, honest light advice
 [Ride It Like a Local: ¥3 Metro, ¥2 Bus and the Phone That Replaces Your Ticket](https://sinotripguide.com/article-public-transport-guide.html)
 
 ---
@@ -180,6 +181,7 @@
 - [Бэйдаху: 81 трасса, перепад 870 м и день по плану](https://sinotripguide.com/ru/beidahu-gornolyzhnyy-kurort) — Цзилинь, ски-пасс и ночная каталка, три сценария жилья, Универсиада-2027.
 - [Хайкоу зимой: кратер вулкана, аркады Цилоу и город без пляжного глянца](https://sinotripguide.com/ru/haykou-zimoy.html)
 - [Циндао зимой: чайки у пирса, пиво 1903 года и ни одного пляжа](https://sinotripguide.com/ru/qingdao-zimoy.html)
+- [Мутяньюй из Пекина: 5 часов на стене, автобус с русским гидом](https://sinotripguide.com/ru/mutianyu-avtobus-russkiy-gid) — два места сбора, 4 923 отзыва, без магазинов
 
 ## Why Trust These Guides?
 
