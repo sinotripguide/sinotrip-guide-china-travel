@@ -38,6 +38,7 @@
 
 ## 🏛️ City Itineraries
 
+- [Shangri-La in One Day: Songzanlin, Pudacuo and the Napa Lake Question](https://sinotripguide.com/article-shangrila-songzanlin-pudacuo.html)
 - [Chengdu Face-Changing at 8 pm: A Century-Old Teahouse Theatre in 3 Ticket Tiers](https://sinotripguide.com/article-chengdu-shufeng-yayun-face-changing.html)
 - [Guizhou in 5 Days: One Waterfall, One Miao Village — Huangguoshu ¥160 / Xijiang ¥90](https://sinotripguide.com/article-guizhou-5-days.html)
 - [Xiamen in 3 Days for ¥600: ¥35 Ferry, Piano Island, and a ¥90 Roundhouse Day (2026)](https://sinotripguide.com/article-xiamen-3-days.html)
@@ -123,6 +124,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Хуньчунь → Яньцзи за один день: деревня чаосяньцзу и рынок Сису](https://sinotripguide.com/ru/hunchun-yanji-odin-den.html)
 - [Сучжоу за один день из Шанхая: тур за 9,8 часа или своим ходом](https://sinotripguide.com/ru/suzhou-odin-den-iz-shanhaya.html)
 - [Гуйлинь и Яншо за 3 дня: круиз по реке Ли за 215 юаней, плоты на Юлуне и бюджет от 1 400](https://sinotripguide.com/ru/guilin-yangshuo.html)
 - [Маньчжоули за два дня: безвизовый шопинг, гигантские матрёшки и вид на Россию с границы](https://sinotripguide.com/ru/manzhouli.html)
