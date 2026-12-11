@@ -38,6 +38,7 @@
 
 ## 🏛️ City Itineraries
 
+- [Jinshanling at Noon, Gubei at Night: One Long Wall Day](https://sinotripguide.com/article-jinshanling-gubei-night.html)
 - [Shangri-La in One Day: Songzanlin, Pudacuo and the Napa Lake Question](https://sinotripguide.com/article-shangrila-songzanlin-pudacuo.html)
 - [Chengdu Face-Changing at 8 pm: A Century-Old Teahouse Theatre in 3 Ticket Tiers](https://sinotripguide.com/article-chengdu-shufeng-yayun-face-changing.html)
 - [Guizhou in 5 Days: One Waterfall, One Miao Village — Huangguoshu ¥160 / Xijiang ¥90](https://sinotripguide.com/article-guizhou-5-days.html)
@@ -124,6 +125,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Сюэсян из Харбина: снежная деревня за один день](https://sinotripguide.com/ru/snezhnyy-gorodok-iz-harbina.html)
 - [Хуньчунь → Яньцзи за один день: деревня чаосяньцзу и рынок Сису](https://sinotripguide.com/ru/hunchun-yanji-odin-den.html)
 - [Сучжоу за один день из Шанхая: тур за 9,8 часа или своим ходом](https://sinotripguide.com/ru/suzhou-odin-den-iz-shanhaya.html)
 - [Гуйлинь и Яншо за 3 дня: круиз по реке Ли за 215 юаней, плоты на Юлуне и бюджет от 1 400](https://sinotripguide.com/ru/guilin-yangshuo.html)
