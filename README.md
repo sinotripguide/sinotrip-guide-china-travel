@@ -82,6 +82,7 @@
 - [Ningbo in a Day: 8 Stops, 6.5 Hours, One Private Car](https://sinotripguide.com/article-ningbo-day-tour-tianyige-moon-lake.html)
 - [Tengchong in December: 96°C Water, a Dead Volcano, a Jade Town](https://sinotripguide.com/article-tengchong-hot-springs-december.html)
 - [Snow Town in Two Days: Two Metres of Snow, One Night in the Village](https://sinotripguide.com/article-china-snow-town-2-days.html)
+- [Beijing in One Day: Temple of Heaven, Tiananmen and the Palace Museum](https://sinotripguide.com/article-beijing-three-tickets-one-day.html)
 
 ## 🏔️ Nature & Icons
 
@@ -189,7 +190,8 @@
 - [Хайкоу зимой: кратер вулкана, аркады Цилоу и город без пляжного глянца](https://sinotripguide.com/ru/haykou-zimoy.html)
 - [Циндао зимой: чайки у пирса, пиво 1903 года и ни одного пляжа](https://sinotripguide.com/ru/qingdao-zimoy.html)
 - [Мутяньюй из Пекина: 5 часов на стене, автобус с русским гидом](https://sinotripguide.com/ru/mutianyu-avtobus-russkiy-gid) — два места сбора, 4 923 отзыва, без магазинов
-- [Фучжоу: императорский банкет Тан — восемь перемен и шоу за 1,5 часа](https://sinotripguide.com/ru/fuzhou-imperatorskiy-banket) — «Фо тяо цян» в каменном горшке, жасминовый чай из списка ЮНЕСКО, 5,0★ по 12 отзывам
+- [Фучжоу: императорский банкет Тан — восемь перемен и шоу за 1,5 часа](https://sinotripguide.com/ru/fuzhou-imperatorskiy-banket)
+- [Летний дворец в Пекине за полдня: экскурсия с билетом и гидом](https://sinotripguide.com/ru/letniy-dvorets-pekin.html) — «Фо тяо цян» в каменном горшке, жасминовый чай из списка ЮНЕСКО, 5,0★ по 12 отзывам
 
 ## Why Trust These Guides?
 
