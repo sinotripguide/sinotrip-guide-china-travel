@@ -38,6 +38,7 @@
 
 ## 🏛️ City Itineraries
 
+- [Red Theatre Beijing: Which Seat Is Worth It?](https://sinotripguide.com/article-red-theatre-acrobatics-seats.html)
 - [Jinshanling at Noon, Gubei at Night: One Long Wall Day](https://sinotripguide.com/article-jinshanling-gubei-night.html)
 - [Shangri-La in One Day: Songzanlin, Pudacuo and the Napa Lake Question](https://sinotripguide.com/article-shangrila-songzanlin-pudacuo.html)
 - [Chengdu Face-Changing at 8 pm: A Century-Old Teahouse Theatre in 3 Ticket Tiers](https://sinotripguide.com/article-chengdu-shufeng-yayun-face-changing.html)
@@ -126,6 +127,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Лешань за один день: Большой Будда, катер или пешком](https://sinotripguide.com/ru/leshan-bolshoy-budda-odin-den.html)
 - [Сюэсян из Харбина: снежная деревня за один день](https://sinotripguide.com/ru/snezhnyy-gorodok-iz-harbina.html)
 - [Хуньчунь → Яньцзи за один день: деревня чаосяньцзу и рынок Сису](https://sinotripguide.com/ru/hunchun-yanji-odin-den.html)
 - [Сучжоу за один день из Шанхая: тур за 9,8 часа или своим ходом](https://sinotripguide.com/ru/suzhou-odin-den-iz-shanhaya.html)
