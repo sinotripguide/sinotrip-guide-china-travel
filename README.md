@@ -38,6 +38,7 @@
 
 ## 🏛️ City Itineraries
 
+- [Jilin Rime Ice: What a 6:30am Tour Really Buys You](https://sinotripguide.com/article-jilin-rime-ice-day-trip.html)
 - [Red Theatre Beijing: Which Seat Is Worth It?](https://sinotripguide.com/article-red-theatre-acrobatics-seats.html)
 - [Jinshanling at Noon, Gubei at Night: One Long Wall Day](https://sinotripguide.com/article-jinshanling-gubei-night.html)
 - [Shangri-La in One Day: Songzanlin, Pudacuo and the Napa Lake Question](https://sinotripguide.com/article-shangrila-songzanlin-pudacuo.html)
@@ -127,6 +128,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Чанчунь за один день: дворец последнего императора и старая киностудия](https://sinotripguide.com/ru/changchun-odin-den-dvorets-imperatora.html)
 - [Лешань за один день: Большой Будда, катер или пешком](https://sinotripguide.com/ru/leshan-bolshoy-budda-odin-den.html)
 - [Сюэсян из Харбина: снежная деревня за один день](https://sinotripguide.com/ru/snezhnyy-gorodok-iz-harbina.html)
 - [Хуньчунь → Яньцзи за один день: деревня чаосяньцзу и рынок Сису](https://sinotripguide.com/ru/hunchun-yanji-odin-den.html)
