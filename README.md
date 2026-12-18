@@ -88,6 +88,7 @@
 
 ## 🏔️ Nature & Icons
 
+- [Hukou in December: 13 Hours for One Frozen Waterfall](https://sinotripguide.com/article-hukou-waterfall-december-from-xian.html) — ¥100 gate, 13-hour day from Xi'an, ice columns, 8 packages, 5.0/5 from 5 reviews
 - [Mohe in Winter: -40°C, Two Villages, One Driver](https://sinotripguide.com/article-mohe-arctic-village-winter.html)
 - [Mount Tai in 2 Days: a 6,000-Step Night Climb to Sunrise — ¥115 Ticket, ¥40 Bus, ¥100 Cable](https://sinotripguide.com/article-taishan-2-days.html)
 - [¥280 a Day in a Painting: 3 Days in Jiuzhaigou at Peak Autumn](https://sinotripguide.com/article-jiuzhaigou-3-days.html)
@@ -129,6 +130,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Турфан зимой из Урумчи: 10 часов, три остановки и разница в десять градусов](https://sinotripguide.com/ru/turfan-zimoy-iz-urumchi.html) — частный тур до 12 человек, англоговорящий гид, Цзяохэ/керез/Пламенные горы
 - [Утайшань за один день из Тайюаня: 1080 ступеней и белая ступа](https://sinotripguide.com/ru/utayshan-odin-den-iz-tayyuanya.html)
 - [Чанчунь за один день: дворец последнего императора и старая киностудия](https://sinotripguide.com/ru/changchun-odin-den-dvorets-imperatora.html)
 - [Лешань за один день: Большой Будда, катер или пешком](https://sinotripguide.com/ru/leshan-bolshoy-budda-odin-den.html)
