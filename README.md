@@ -125,6 +125,7 @@
 - [Hanfu in Shanghai: What a Yu Garden Photo Shoot Really Costs](https://sinotripguide.com/article-shanghai-yu-garden-hanfu) — Yu Garden, three package tiers, Monday closure, honest light advice
 - [Sixty Dumplings Before Noon: A Beijing Cooking Class](https://sinotripguide.com/article-beijing-dumpling-cooking-class) — 8 a.m. market run, the fold that fails first, winter-solstice table, 5.0/5 from 26 reviews
 [Ride It Like a Local: ¥3 Metro, ¥2 Bus and the Phone That Replaces Your Ticket](https://sinotripguide.com/article-public-transport-guide.html)
+- [Yuntai in Winter: 6 Hours Inside a Red Canyon](https://sinotripguide.com/article-yuntai-mountain-winter-day-tour) — &#165;120 winter ticket, 1,500 m one-way gorge, a 314 m fall
 
 ---
 
@@ -200,6 +201,7 @@
 - [Мутяньюй из Пекина: 5 часов на стене, автобус с русским гидом](https://sinotripguide.com/ru/mutianyu-avtobus-russkiy-gid) — два места сбора, 4 923 отзыва, без магазинов
 - [Фучжоу: императорский банкет Тан — восемь перемен и шоу за 1,5 часа](https://sinotripguide.com/ru/fuzhou-imperatorskiy-banket)
 - [Летний дворец в Пекине за полдня: экскурсия с билетом и гидом](https://sinotripguide.com/ru/letniy-dvorets-pekin.html) — «Фо тяо цян» в каменном горшке, жасминовый чай из списка ЮНЕСКО, 5,0★ по 12 отзывам
+- [Иньчуань за один день: мавзолеи Сися и вино](https://sinotripguide.com/ru/inychuan-sisha-vinogradniki) — ЮНЕСКО с 2025 года, 271 могила, наскальные рисунки и три бокала
 
 ## Why Trust These Guides?
 
