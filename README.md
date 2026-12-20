@@ -85,6 +85,7 @@
 - [Tengchong in December: 96°C Water, a Dead Volcano, a Jade Town](https://sinotripguide.com/article-tengchong-hot-springs-december.html)
 - [Snow Town in Two Days: Two Metres of Snow, One Night in the Village](https://sinotripguide.com/article-china-snow-town-2-days.html)
 - [Beijing in One Day: Temple of Heaven, Tiananmen and the Palace Museum](https://sinotripguide.com/article-beijing-three-tickets-one-day.html)
+- [Ordos in Winter: Dunes, a Mausoleum, One Long Day](https://sinotripguide.com/article-ordos-whistling-dune-genghis-khan)
 
 ## 🏔️ Nature & Icons
 
@@ -202,6 +203,7 @@
 - [Фучжоу: императорский банкет Тан — восемь перемен и шоу за 1,5 часа](https://sinotripguide.com/ru/fuzhou-imperatorskiy-banket)
 - [Летний дворец в Пекине за полдня: экскурсия с билетом и гидом](https://sinotripguide.com/ru/letniy-dvorets-pekin.html) — «Фо тяо цян» в каменном горшке, жасминовый чай из списка ЮНЕСКО, 5,0★ по 12 отзывам
 - [Иньчуань за один день: мавзолеи Сися и вино](https://sinotripguide.com/ru/inychuan-sisha-vinogradniki) — ЮНЕСКО с 2025 года, 271 могила, наскальные рисунки и три бокала
+- [Из Ланьчжоу в Лабранг: 14 часов, 4 остановки, 280 км](https://sinotripguide.com/ru/labrang-iz-lanchzhou-odin-den) — Лабранг, луга Санкэ, Бафан ши сань сян, вход включён
 
 ## Why Trust These Guides?
 
