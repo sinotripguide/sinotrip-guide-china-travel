@@ -37,6 +37,7 @@
 - [¥14 Start, ¥1.8 per km: How I Ordered Every Ride in China With Didi (and You Can Too)](https://sinotripguide.com/article-didi-ride-hailing-guide.html)
 
 ## 🏛️ City Itineraries
+- [Lushan by coach: 12.5 hours, 14 stops, ¥90 not included](https://sinotripguide.com/article-lushan-nanchang-day-tour)
 
 - [Jilin Rime Ice: What a 6:30am Tour Really Buys You](https://sinotripguide.com/article-jilin-rime-ice-day-trip.html)
 - [Red Theatre Beijing: Which Seat Is Worth It?](https://sinotripguide.com/article-red-theatre-acrobatics-seats.html)
@@ -133,6 +134,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Волга-Мэнор: 30 км от Харбина, 188 юаней и правда о «русском»](https://sinotripguide.com/ru/volga-manor-iz-harbina)
 - [Турфан зимой из Урумчи: 10 часов, три остановки и разница в десять градусов](https://sinotripguide.com/ru/turfan-zimoy-iz-urumchi.html) — частный тур до 12 человек, англоговорящий гид, Цзяохэ/керез/Пламенные горы
 - [Утайшань за один день из Тайюаня: 1080 ступеней и белая ступа](https://sinotripguide.com/ru/utayshan-odin-den-iz-tayyuanya.html)
 - [Чанчунь за один день: дворец последнего императора и старая киностудия](https://sinotripguide.com/ru/changchun-odin-den-dvorets-imperatora.html)
