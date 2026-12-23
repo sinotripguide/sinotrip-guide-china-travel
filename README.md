@@ -37,6 +37,7 @@
 - [¥14 Start, ¥1.8 per km: How I Ordered Every Ride in China With Didi (and You Can Too)](https://sinotripguide.com/article-didi-ride-hailing-guide.html)
 
 ## 🏛️ City Itineraries
+- [Detian Falls in December: 14 Hours, One Hour of Water](https://sinotripguide.com/article-detian-falls-nanning-day-tour)
 - [Lushan by coach: 12.5 hours, 14 stops, ¥90 not included](https://sinotripguide.com/article-lushan-nanchang-day-tour)
 
 - [Jilin Rime Ice: What a 6:30am Tour Really Buys You](https://sinotripguide.com/article-jilin-rime-ice-day-trip.html)
@@ -134,6 +135,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [«Вечная печаль» в Хуацине: третий сеанс и холод](https://sinotripguide.com/ru/vechnaya-pechal-huaqing)
 - [Волга-Мэнор: 30 км от Харбина, 188 юаней и правда о «русском»](https://sinotripguide.com/ru/volga-manor-iz-harbina)
 - [Турфан зимой из Урумчи: 10 часов, три остановки и разница в десять градусов](https://sinotripguide.com/ru/turfan-zimoy-iz-urumchi.html) — частный тур до 12 человек, англоговорящий гид, Цзяохэ/керез/Пламенные горы
 - [Утайшань за один день из Тайюаня: 1080 ступеней и белая ступа](https://sinotripguide.com/ru/utayshan-odin-den-iz-tayyuanya.html)
