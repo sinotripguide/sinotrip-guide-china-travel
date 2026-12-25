@@ -37,6 +37,7 @@
 - [¥14 Start, ¥1.8 per km: How I Ordered Every Ride in China With Didi (and You Can Too)](https://sinotripguide.com/article-didi-ride-hailing-guide.html)
 
 ## 🏛️ City Itineraries
+- [Qingcheng and Dujiangyan in One Day: ¥60, ¥80, 8 Hours Apart](https://sinotripguide.com/article-dujiangyan-qingcheng-day-tour)
 - [Qiandao Lake in Winter: 12 Hours Out for 4 on Water](https://sinotripguide.com/article-qiandao-lake-hangzhou-day-tour)
 - [Detian Falls in December: 14 Hours, One Hour of Water](https://sinotripguide.com/article-detian-falls-nanning-day-tour)
 - [Lushan by coach: 12.5 hours, 14 stops, ¥90 not included](https://sinotripguide.com/article-lushan-nanchang-day-tour)
@@ -136,6 +137,7 @@
 
 ## 🇷🇺 Русский раздел / Russian Guides
 
+- [Чайная церемония в Шанхае: 90 минут, гайвань и три сорта](https://sinotripguide.com/ru/chaynaya-tseremoniya-shankhay)
 - [Киты у Вэйчжоу: 2 часа в море и честный шанс](https://sinotripguide.com/ru/kity-weizhou-dekabr)
 - [«Вечная печаль» в Хуацине: третий сеанс и холод](https://sinotripguide.com/ru/vechnaya-pechal-huaqing)
 - [Волга-Мэнор: 30 км от Харбина, 188 юаней и правда о «русском»](https://sinotripguide.com/ru/volga-manor-iz-harbina)
