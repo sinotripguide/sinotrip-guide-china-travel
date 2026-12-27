@@ -118,6 +118,7 @@
 
 ## 🍜 Food & Tours
 
+- [Xi'an after dark: 4 stops, 7 snacks, 3 hours](https://sinotripguide.com/article-xian-muslim-quarter-food-tour)
 - [How to Order Hotpot Like a Local](https://sinotripguide.com/article-hotpot-ordering-guide.html)
 - [I Ate Through China's Street Food on ¥150 — What's Worth It](https://sinotripguide.com/article-street-food-night-market.html)
 - [Private Tour vs Group Tour in China: Which Pays Off?](https://sinotripguide.com/article-private-vs-group-tour.html)
@@ -214,6 +215,7 @@
 - [Иньчуань за один день: мавзолеи Сися и вино](https://sinotripguide.com/ru/inychuan-sisha-vinogradniki) — ЮНЕСКО с 2025 года, 271 могила, наскальные рисунки и три бокала
 - [Из Ланьчжоу в Лабранг: 14 часов, 4 остановки, 280 км](https://sinotripguide.com/ru/labrang-iz-lanchzhou-odin-den) — Лабранг, луга Санкэ, Бафан ши сань сян, вход включён
 - [Цюйфу за день: три места Конфуция и 140 юаней](https://sinotripguide.com/ru/qufu-tri-mesta-konfutsiya)
+- [Лю Саньцзе: шоу на воде за 70 минут и 8 билетов](https://sinotripguide.com/ru/lyu-sancze-shou-yansho)
 
 ## Why Trust These Guides?
 
