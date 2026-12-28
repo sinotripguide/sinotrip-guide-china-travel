@@ -37,6 +37,7 @@
 - [¥14 Start, ¥1.8 per km: How I Ordered Every Ride in China With Didi (and You Can Too)](https://sinotripguide.com/article-didi-ride-hailing-guide.html)
 
 ## 🏛️ City Itineraries
+- [Jiayuguan in winter: 3 wall sites, 1 ticket, 15 km](https://sinotripguide.com/article-jiayuguan-three-sites-one-ticket)
 - [Qingcheng and Dujiangyan in One Day: ¥60, ¥80, 8 Hours Apart](https://sinotripguide.com/article-dujiangyan-qingcheng-day-tour)
 - [Qiandao Lake in Winter: 12 Hours Out for 4 on Water](https://sinotripguide.com/article-qiandao-lake-hangzhou-day-tour)
 - [Detian Falls in December: 14 Hours, One Hour of Water](https://sinotripguide.com/article-detian-falls-nanning-day-tour)
@@ -216,6 +217,7 @@
 - [Из Ланьчжоу в Лабранг: 14 часов, 4 остановки, 280 км](https://sinotripguide.com/ru/labrang-iz-lanchzhou-odin-den) — Лабранг, луга Санкэ, Бафан ши сань сян, вход включён
 - [Цюйфу за день: три места Конфуция и 140 юаней](https://sinotripguide.com/ru/qufu-tri-mesta-konfutsiya)
 - [Лю Саньцзе: шоу на воде за 70 минут и 8 билетов](https://sinotripguide.com/ru/lyu-sancze-shou-yansho)
+- [Кульджа за один день: 6 улиц и 1300 аккордеонов](https://sinotripguide.com/ru/kuldzha-tri-ulitsy)
 
 ## Why Trust These Guides?
 
